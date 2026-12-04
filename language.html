@@ -1,35 +1,113 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>भाषा चुनें</title>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
       text-align: center;
-      background: #e8f5e9;
+      padding: 20px;
       font-family: "Hind", sans-serif;
+      background: linear-gradient(135deg, #fff8e7, #f5dfb5);
     }
+
+    .container {
+      width: 100%;
+      max-width: 500px;
+      padding: 40px 20px;
+      background: #fffdf7;
+      border: 2px solid #c49a48;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(90, 55, 10, 0.15);
+    }
+
+    .symbol {
+      font-size: 35px;
+      color: #a52a2a;
+      margin-bottom: 15px;
+    }
+
     h2 {
-      font-size: 2rem;
-      margin: 30px 0;
+      font-size: 28px;
+      color: #a52a2a;
+      margin: 10px 0;
     }
+
+    h3 {
+      font-size: 19px;
+      color: #70452a;
+      font-weight: normal;
+      margin-bottom: 30px;
+    }
+
     .btn {
       display: inline-block;
-      margin: 15px;
-      padding: 15px 30px;
-      font-size: 1.2rem;
-      border-radius: 8px;
+      margin: 10px;
+      min-width: 130px;
+      padding: 14px 25px;
+      font-size: 19px;
+      border-radius: 30px;
       text-decoration: none;
-      color: #fff;
+      color: white;
+      transition: 0.3s;
     }
-    .hi { background: #388e3c; }
-    .en { background: #1976d2; }
+
+    .hi {
+      background: #a52a2a;
+    }
+
+    .en {
+      background: #76552c;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      opacity: 0.9;
+    }
+
+    .footer {
+      margin-top: 30px;
+      color: #8b7355;
+      font-size: 14px;
+    }
   </style>
 </head>
+
 <body>
-  <h2>कृपया भाषा चुनें</h2>
-  <h3>please choose your langusge</h3>
-  <a href="about-hi.html" class="btn hi">हिन्दी</a>
-  <a href="about-en.html" class="btn en">English</a>
+
+  <div class="container">
+
+    <div class="symbol">॥ ॐ ॥</div>
+
+    <h2>कृपया अपनी भाषा चुनें</h2>
+
+    <h3>Please Choose Your Language</h3>
+
+    <a href="about-hi.html" class="btn hi">
+      हिन्दी
+    </a>
+
+    <a href="about-en.html" class="btn en">
+      English
+    </a>
+
+    <div class="footer">
+      ॥ शुभारंभ ॥
+    </div>
+
+  </div>
+
 </body>
 </html>
